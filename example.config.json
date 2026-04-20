@@ -1,0 +1,37 @@
+{
+  "server": {
+    "port": 3000,
+    "host": "0.0.0.0",
+    "trustProxy": false
+  },
+  "session": {
+    "timeout": 3600,
+    "checkPeriod": 600,
+    "cookie": {
+      "name": "sessionId",
+      "httpOnly": true,
+      "sameSite": "strict",
+      "secure": false
+    }
+  },
+  "serverPool": {
+    "defaultMaxConnections": 100,
+    "healthCheckInterval": 30000,
+    "autoAddServers": false
+  },
+  "proxy": {
+    "timeout": 30000,
+    "proxyTimeout": 30000,
+    "changeOrigin": true,
+    "followRedirects": false
+  },
+  "logging": {
+    "level": "info",
+    "format": "combined"
+  },
+  "monitoring": {
+    "enableMetrics": true,
+    "metricsPort": 9090,
+    "enableHealthCheck": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "server-cluster-proxy",
+  "version": "1.0.0",
+  "description": "A server cluster frontend with session management and load balancing",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "load-balancing",
+    "proxy",
+    "session-management",
+    "cluster"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.0",
+    "supertest": "^6.3.3"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "http-proxy-middleware": "^2.0.6",
+    "morgan": "^1.10.1",
+    "node-cache": "^5.1.2",
+    "uuid": "^9.0.0"
+  }
+}

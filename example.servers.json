@@ -1,0 +1,37 @@
+[
+  {
+    "id": "web-server-1",
+    "host": "localhost",
+    "port": 8081,
+    "maxConnections": 100,
+    "weight": 1
+  },
+  {
+    "id": "web-server-2",
+    "host": "localhost",
+    "port": 8082,
+    "maxConnections": 100,
+    "weight": 1
+  },
+  {
+    "id": "web-server-3",
+    "host": "localhost",
+    "port": 8083,
+    "maxConnections": 150,
+    "weight": 2
+  },
+  {
+    "id": "api-server-1",
+    "host": "api.example.com",
+    "port": 443,
+    "maxConnections": 200,
+    "weight": 1
+  },
+  {
+    "id": "api-server-2",
+    "host": "api-backup.example.com",
+    "port": 443,
+    "maxConnections": 200,
+    "weight": 1
+  }
+]
