@@ -63,8 +63,8 @@ class App {
     this.app.use(morgan(this.config.logging.format));
 
     // 解析JSON和URL编码数据
-    this.app.use(express.json());
-    this.app.use(express.urlencoded({ extended: true }));
+    // this.app.use(express.json());
+    // this.app.use(express.urlencoded({ extended: true }));
 
     // Cookie解析
     this.app.use(cookieParser());
